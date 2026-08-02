@@ -10,7 +10,8 @@ body {
 }
 
 #testimonial-grid-container {
-    padding-top: 3%;
+    max-width: 1440px;
+    padding: 5% 3%;
 }
 
 #testimonial-1,
@@ -120,7 +121,7 @@ body {
         flex-basis: 35%;
     }
     #testimonial-grid-container {
-        max-width: 80%;
+        width: 80%;
         margin: 0 auto;
     }
     #testimonial-5 {
